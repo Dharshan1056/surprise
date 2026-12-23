@@ -28,7 +28,7 @@
 
   const gift = document.getElementById("gift");
   gift.onclick = () => {
-    document.getElementById("title").textContent = bhavya;
+    document.getElementById("title").textContent = BHAVAYA;
     const msg = document.getElementById("message");
     msg.textContent = myMessage;
     msg.hidden = false;
