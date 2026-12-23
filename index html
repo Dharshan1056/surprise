@@ -23,12 +23,12 @@
 </main>
 <script>
   // Change these two lines
-  const herName = "My love";
-  const myMessage = "You make every day better. Merry Christmas! ❤️";
+  const herName = "My princess";
+  const myMessage = "You make every day better. love you lot! ❤️";
 
   const gift = document.getElementById("gift");
   gift.onclick = () => {
-    document.getElementById("title").textContent = herName;
+    document.getElementById("title").textContent = BHAVYA;
     const msg = document.getElementById("message");
     msg.textContent = myMessage;
     msg.hidden = false;
